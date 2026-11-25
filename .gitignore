@@ -1,0 +1,26 @@
+# Data and large files
+data/
+landslde_project/data/
+**/data/
+*.gpkg
+*.tif
+*.tiff
+*.nc4
+*.hdf5
+*.parquet
+*.csv
+*.zip
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
