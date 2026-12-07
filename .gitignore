@@ -3,6 +3,7 @@ data/
 landslde_project/data/
 **/data/
 *.gpkg
+!landslde_project/model_artifacts/NER_boundary.gpkg
 *.tif
 *.tiff
 *.nc4
